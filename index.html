@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Meretchen Clarion — Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- AOS (Animate On Scroll) -->
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <meta name="description"
+    content="Meretchen Clarion — Portfolio showcasing projects, skills, and a Grading Management System desktop app built with Godot & GDScript." />
+</head>
+
+<body>
+  <!-- SIDEBAR -->
+  <aside id="sidebar" class="sidebar" aria-label="Sidebar navigation">
+    <div class="profile-section" role="region" aria-label="Profile">
+      <!-- Replace src with your image path -->
+      <img src="chen.jfif" alt="Meretchen Clarion" class="profile-img" />
+      <h1 class="profile-name">Meretchen Clarion</h1>
+      <p class="profile-sub">🎓 DSSC Student</p>
+
+      <div class="switch-container">
+        <span>Dark Mode</span>
+        <label class="switch">
+          <input type="checkbox" id="darkModeSwitch">
+          <span class="slider round"></span>
+        </label>
+      </div>
+    </div>
+
+    <nav class="nav-links" role="navigation" aria-label="Main">
+      <a class="nav-link" href="#home"><i class="fa-solid fa-house"></i> Home</a>
+      <a class="nav-link" href="#resume"><i class="fa-solid fa-file"></i> Resume</a>
+      <a class="nav-link" href="#education"><i class="fa-solid fa-graduation-cap"></i> Education</a>
+      <a class="nav-link" href="#skills"><i class="fa-solid fa-lightbulb"></i> Skills</a>
+      <a class="nav-link" href="#experience"><i class="fa-solid fa-briefcase"></i> Experience</a>
+      <a class="nav-link" href="#activities"><i class="fa-solid fa-list"></i> Activities</a>
+      <a class="nav-link" href="#contact"><i class="fa-solid fa-comments"></i> Contact</a>
+    </nav>
+
+
+    </div>
+  </aside>
+
+  <!-- MENU TOGGLE for small screens -->
+  <button id="menuToggle" class="menu-toggle" aria-label="Toggle menu" title="Open menu"><i
+      class="fa-solid fa-bars"></i></button>
+
+  <!-- MAIN -->
+  <main id="mainContent">
+    <!-- HOME / INTRO -->
+    <section id="home" class="hero card" data-aos="fade-up" style="background: pink;">
+      <div class="hero-left">
+        <h2>Welcome — I’m <span class="accent">Meretchen Clarion</span></h2>
+        <p class="lead">Aspiring developer focused on clean UI, accessible design, and interactive desktop applications.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- Resume Overview -->
+    <section id="resume" class="card" data-aos="fade-up">
+      <h2>Resume Overview</h2>
+      <div class="resume-summary">
+        <h3>Clarion Chen</h3>
+        <p><strong>A Student — Aspiring Developer</strong></p>
+        <p>Email: <a href="mailto:your@email.com">clarionchenllego@gmail.com</a></p>
+        <p>Location: Davao del Sur, Philippines</p>
+        <p>
+          I am a passionate student developer from Davao del Sur State College specializing in UI/UX design and desktop
+          app development.
+        </p>
+
+
+        <a href="CLARION.RESUME.pdf" target="_blank" rel="noopener" class="btn"
+          style="margin-top: 10px; display: inline-block;">
+          <i class="fa-solid fa-download"></i> Download Resume
+        </a>
+      </div>
+    </section>
+
+
+
+    <!-- Education -->
+    <section id="education" class="card" data-aos="fade-up" style="background:pink;">
+      <h2>Education</h2>
+      <ul>
+        <li>
+          <p></p> <strong>Diploma — Information Technology</strong><br />
+          Davao del Sur State College — 2022–2025
+        <li>
+          <strong>Science, Technology, Engineering, and Mathematics.</strong><br />
+          Asian Institute of Technology — 2019–2022
+        </li>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="card" data-aos="fade-up">
+      <h2>Skills</h2>
+      <div class="skill">
+        <label>HTML & CSS</label>
+        <div class="skill-bar">
+          <div style="width:90%"></div>
+        </div>
+      </div>
+      <div class="skill">
+        <label>JavaScript</label>
+        <div class="skill-bar">
+          <div style="width:85%"></div>
+        </div>
+      </div>
+      <div class="skill">
+        <label>Python</label>
+        <div class="skill-bar">
+          <div style="width:80%"></div>
+        </div>
+      </div>
+      <div class="skill">
+        <label>Godot Engine & GDScript</label>
+        <div class="skill-bar">
+          <div style="width:75%"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="card" data-aos="fade-up" style="background:pink;">
+      <h2>Experience</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <span class="timeline-date">June 2023 — Aug 2023</span>
+          <h5>Software Developer Intern</h5>
+          <p>Worked on web development projects using HTML, CSS, and JavaScript.</p>
+        </div>
+      </div>
+      <div class="section">
+        <h4>Projects</h4>
+        <div class="project-card">
+          <h5>Grading Management System</h5>
+          <p>Desktop app made with Godot Engine, GDScript & MySQL to manage student grades efficiently.</p>
+        </div>
+        <div class="project-card">
+          <h5>Personal Portfolio Website</h5>
+          <p>Responsive site built with HTML, CSS & JavaScript to showcase projects.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACTIVITIES-->
+    <section id="activities" class="card projects-section" data-aos="fade-up">
+      <h3>Activities</h3>
+      <div class="project-grid">
+        <!-- Activity 1 -->
+        <div class="project" data-aos="zoom-in">
+          <h4>Activity 1</h4>
+          <p>Hover Card</p>
+          <button class="view-btn" data-src="Activity1/Activity1.html" data-title="Activity 1">View Activity</button>
+        </div>
+
+        <!-- Activity 2 -->
+        <div class="project" data-aos="zoom-in" data-aos-delay="50">
+          <h4>Activity 2</h4>
+          <p>Interactive App</p>
+          <button class="view-btn" data-src="Activity2/Activity2.html" data-title="Activity 2">View Activity</button>
+        </div>
+
+        <!-- Activity 3 -->
+        <div class="project" data-aos="zoom-in" data-aos-delay="100">
+          <h4>Activity 3</h4>
+          <p>Logo & Dark Mode</p>
+          <button class="view-btn" data-src="Activity3/Activity3.html" data-title="Activity 3">View Activity</button>
+        </div>
+
+        <!-- Activity 4 -->
+        <div class="project" data-aos="zoom-in" data-aos-delay="150">
+          <h4>Activity 4</h4>
+          <p>Creative Layout</p>
+          <button class="view-btn" data-src="fourth/index.html" data-title="Activity 4">View Activity</button>
+        </div>
+
+        <!-- Activity  -->
+        <div class="project" data-aos="zoom-in" data-aos-delay="200">
+          <h4>🛒 Activity 5</h4>
+          <p>Highlight orders, delete, and reset on close.</p>
+          <button class="view-btn" data-src="grocery" data-title="Grocery List">View Activity</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="card contact-card" data-aos="fade-up">
+      <h3>Contact Me</h3>
+
+      <div class="social-links" aria-hidden="false">
+        <a href="https://www.facebook.com/chen.clarion.2024" target="_blank" class="social fb" aria-label="Facebook"><i
+            class="fa-brands fa-facebook"></i> Facebook</a>
+        <a href="mailto:your@email.com" class="social mail" aria-label="Email"><i class="fa-solid fa-envelope"></i>
+          Email</a>
+        <a href="https://www.instagram.com/chennainye?igsh=dmttdmp1Mnp6dzg1" target="_blank" class="social ig"
+          aria-label="Instagram"><i class="fa-brands fa-instagram"></i> Instagram</a>
+        <a href="https://www.tiktok.com/@skedidirt" target="_blank" class="social tiktok" aria-label="TikTok"><i
+            class="fa-brands fa-tiktok"></i> TikTok</a>
+      </div>
+
+      <form id="contactForm" class="contact-form" aria-label="Contact form">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <textarea id="message" rows="5" placeholder="Your Message..." required></textarea>
+        <button type="submit" id="sendBtn" class="btn">Send Message</button>
+        <p id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <!-- EXISTING MODALS (unchanged) -->
+  <div id="hoverModal1" class="modal" data-theme="blue" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-content">
+      <button class="close" aria-label="Close modal">&times;</button>
+      <h4>🎨 Hover Card</h4>
+      <div class="card hover-card hover-only">
+        <img src="img/drop.png" alt="Meretchen" />
+        <h5>Meretchen Clarion</h5>
+        <p class="short">Passionate about UI & accessibility.</p>
+        <div class="info">
+          <p>I am a self-made programmer. My passion runs through my blood.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="aboutModal" class="modal" data-theme="amber" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-content">
+      <button class="close" aria-label="Close modal">&times;</button>
+      <h4>📜 About Me</h4>
+      <div class="card hover-card">
+        <img src="chenny.jpg" alt="chenny" />
+        <h5>Meretchen Clarion</h5>
+        <p>Clean design. Clear purpose. Simple joy.</p>
+        <button id="btn-aboutme" class="btn btn-sm">About Me</button>
+        <div id="info" class="hide">
+          <p>I am a self-made programmer. My passion runs through my blood.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="darkmodeModal" class="modal" data-theme="blue" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-content">
+      <button class="close" aria-label="Close modal">&times;</button>
+      <h4>🌙 Dark Mode Demo</h4>
+      <div class="card hover-card hover-only">
+        <p>Switch themes using the toggle in the sidebar. Your preference is saved.</p>
+        <div class="info">
+          <p>Try toggling the switch — theme persists across reloads.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="hoverModal2" class="modal" data-theme="blue" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-content">
+      <button class="close" aria-label="Close modal">&times;</button>
+      <h4>🎨 Hover Card (Alternative)</h4>
+      <div class="card hover-card hover-only">
+        <img src="chen.jfif" alt="chen" />
+        <h5>Meretchen Clarion</h5>
+        <p class="short">UI & experimentation.</p>
+        <div class="info">
+          <p>Another hover variation for subtle micro-interactions.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EXISTING GROCERY MODAL (kept but unused for Activities) -->
+  <div id="groceryModal" class="modal" data-theme="green" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-content">
+      <button class="close" aria-label="Close modal">&times;</button>
+      <h4>🛒 Grocery List</h4>
+      <div class="grocery-app">
+        <div class="grocery-controls">
+          <input type="text" id="itemInput" placeholder="Enter item..." aria-label="New item" />
+          <button id="addItemBtn" class="btn btn-sm">Add</button>
+        </div>
+        <div class="grocery-controls">
+          <input type="text" id="searchInput" placeholder="Search item..." aria-label="Search items" />
+          <button id="clearAllBtn" class="clear-btn">Clear All</button>
+        </div>
+        <ul id="groceryList" aria-live="polite"></ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- NEW single activity modal (used for Activities 1-5) -->
+  <div id="activityModal" class="modal" data-theme="blue" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-content" style="max-width:900px;">
+      <button class="close activity-close" aria-label="Close modal">&times;</button>
+      <h4 id="activityModalTitle">Activity Preview</h4>
+
+      <!-- iframe used for Activity 1-4 -->
+      <iframe id="activityModalFrame" src=""
+        style="width:100%;height:520px;border:0;border-radius:10px;display:block;"></iframe>
+
+      <!-- grocery container (hidden by default) -->
+      <div id="activityGrocery" class="grocery-app hidden" style="margin-top:14px;">
+        <div class="glass-card">
+          <div class="grocery-controls">
+            <input type="text" id="act_itemInput" placeholder="Item name" />
+            <input type="number" id="act_qtyInput" placeholder="Qty" min="1" value="1" style="width:90px;" />
+            <button id="act_addItemBtn">Add</button>
+          </div>
+          <ul id="act_groceryList"></ul>
+          <div style="margin-top:10px;">
+            <button id="act_clearAllBtn" class="clear-btn">Clear All</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script src="script.js"></script>
+  <script>
+    // initialize AOS
+    AOS.init({ once: true, duration: 700 });
+  </script>
+</body>
+
+</html>

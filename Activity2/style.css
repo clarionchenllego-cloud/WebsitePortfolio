@@ -1,0 +1,56 @@
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: pink;
+  font-family: Arial, sans- serif;
+}
+.card{
+  width: 250px;
+  text-align: center;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+  
+}
+.card:hover{
+  transform: translateY(-5px);
+  
+}
+.card img{
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.card p{
+  margin-top: 15px;
+  color: #333;
+  line-height: 1.4;
+  
+}
+
+#btn-aboutme{
+  background-color: chocolate;
+  color: wheat;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 15px;
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 15px;
+}
+#btn-aboutme:hover{
+  background-color: coral;
+}
+.hide{
+  display: none;
+  
+}
+#info{
+  margin-top: 15px;
+  color:black;
+}
